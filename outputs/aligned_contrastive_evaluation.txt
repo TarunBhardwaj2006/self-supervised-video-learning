@@ -1,0 +1,20 @@
+ALIGNED CONTRASTIVE EVALUATION
+Videos: 244
+Training videos: 170
+Testing videos: 74
+Classes: 20
+Frames per video: 4
+Representation: mean of projection embeddings
+All models use the same saved train/test split.
+
+Random CNN projection embeddings
+Accuracy: 0.2973 (29.73%)
+Macro F1: 0.2837
+
+Original self-supervised projection embeddings
+Accuracy: 0.2162 (21.62%)
+Macro F1: 0.1661
+
+Video-level contrastive projection embeddings
+Accuracy: 0.2703 (27.03%)
+Macro F1: 0.2262

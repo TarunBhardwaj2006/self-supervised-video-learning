@@ -1,0 +1,12 @@
+
+FINAL COMPARISON
+CNN-only accuracy: 0.2703
+CNN-only macro F1: 0.2516
+CNN + GRU accuracy: 0.1757
+CNN + GRU macro F1: 0.1453
+Training videos: 170
+Test videos: 74
+Classes: 20
+
+Note: Results are preliminary and use a small subset.
+The GRU was trained with labeled training videos.

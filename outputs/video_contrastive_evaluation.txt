@@ -1,0 +1,18 @@
+VIDEO-LEVEL CONTRASTIVE EVALUATION
+Videos: 244
+Training videos: 170
+Testing videos: 74
+Classes: 20
+All models use the same saved train/test split.
+
+Random CNN
+Accuracy: 0.3243 (32.43%)
+Macro F1: 0.3071
+
+Original self-supervised CNN
+Accuracy: 0.2703 (27.03%)
+Macro F1: 0.2516
+
+Video-level contrastive CNN
+Accuracy: 0.2162 (21.62%)
+Macro F1: 0.2075

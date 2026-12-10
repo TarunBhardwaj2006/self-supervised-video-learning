@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+colab_dataset/
+colab_dataset.zip
+processed_frames/

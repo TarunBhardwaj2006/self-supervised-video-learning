@@ -1,0 +1,22 @@
+FEATURE ABLATION EXPERIMENT
+========================================
+Evaluation videos: 244
+Classes: 20
+Train samples: 170
+Test samples: 74
+
+Random CNN features
+Accuracy: 0.2703
+Macro F1: 0.2563
+Weighted F1: 0.2473
+
+Trained CNN features
+Accuracy: 0.2703
+Macro F1: 0.2516
+Weighted F1: 0.2547
+
+Trained projection embeddings
+Accuracy: 0.2027
+Macro F1: 0.1576
+Weighted F1: 0.1674
+

@@ -1,0 +1,18 @@
+SELF-SUPERVISED VIDEO LEARNING: BASELINE COMPARISON
+=======================================================
+Evaluation videos: 242
+Evaluation classes: 20
+Training samples: 169
+Testing samples: 73
+
+Random CNN Encoder
+Accuracy: 0.3014
+Macro F1: 0.2829
+Weighted F1: 0.2822
+
+Self-Supervised Trained Encoder
+Accuracy: 0.2603
+Macro F1: 0.2195
+Weighted F1: 0.2306
+
+Trained encoder accuracy difference vs random: -4.11 percentage points

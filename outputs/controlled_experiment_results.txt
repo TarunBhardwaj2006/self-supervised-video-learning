@@ -1,0 +1,22 @@
+
+CONTROLLED EXPERIMENT RESULTS
+Videos: 244
+Classes: 20
+Training videos: 170
+Testing videos: 74
+Train/test video overlap: 0
+
+Random CNN + Logistic Regression
+Accuracy: 0.2703
+Macro F1: 0.2563
+
+Self-Supervised CNN + Logistic Regression
+Accuracy: 0.2703
+Macro F1: 0.2516
+
+Self-Supervised CNN + Trained GRU Classifier
+Accuracy: 0.1622
+Macro F1: 0.1245
+
+Note: The GRU uses supervised labels for training.
+This is a preliminary 20-class subset experiment.
